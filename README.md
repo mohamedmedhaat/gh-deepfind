@@ -29,15 +29,15 @@ The project with 9,400 stars is gone, because it held one text file. The one wit
 ## Install
 
 You need Python 3.10 or newer and the [GitHub command line](https://cli.github.com), signed in
-once with `gh auth login`. From this folder:
+once with `gh auth login`.
 
 ```
-pipx install .        # or: pip install .
+pipx install git+https://github.com/mohamedmedhaat/gh-deepfind        # or: pip install git+...
 ```
 
 ## Use
 
-1. Copy `examples/jobs.json` and write your own job: the gap in plain words, a few searches, and if
+1. Copy [`examples/jobs.json`](examples/jobs.json) and write your own job: the gap in plain words, a few searches, and if
    you like some searches inside files.
 2. Name a model. Anything with an OpenAI-compatible address works:
 
