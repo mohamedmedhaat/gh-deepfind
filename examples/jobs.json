@@ -1,0 +1,14 @@
+{
+  "bird-sounds": {
+    "gap": "I record bird song in my garden and want to know which species I hear, offline, on a small computer. I lack: a detector that splits long recordings into calls, and a way to check how often it is wrong.",
+    "about_you": "A Raspberry Pi 5 and a laptop without a graphics card. I can run Python.",
+    "queries": ["bird sound classification", "bioacoustics detector", "topic:bioacoustics"],
+    "code": ["\"bird\" \"spectrogram\" \"raspberry\" filename:README.md"]
+  },
+  "map-printing": {
+    "gap": "I want to print large hiking maps at home on several sheets. I lack: clean contour lines from open height data, and splitting one map over many pages with overlap marks.",
+    "about_you": "A laptop and an A4 printer. I know a little Python and no map software.",
+    "queries": ["contour lines elevation map", "print map tiles pdf", "hiking map openstreetmap"],
+    "code": ["\"contour\" \"hillshade\" \"pdf\" filename:README.md"]
+  }
+}
